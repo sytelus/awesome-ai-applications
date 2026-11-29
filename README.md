@@ -20,6 +20,8 @@ Please send pull request if you think something should belong to this list.
 
 
 
+
+* **Visual teaching reference implementation**: [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Replay model-generated whiteboard explanations and inspect a maintainer-published benchmark; new generation needs API keys.
 ## Credits
 
 * https://github.com/nashory/gans-awesome-applications
