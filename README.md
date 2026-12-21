@@ -20,6 +20,8 @@ Please send pull request if you think something should belong to this list.
 
 
 
+
+* **Source-grounded tutoring with action permissions** - [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) provides a tutor skill, chapter-path app and scripted behavior benchmark; own-material generation requires API keys.
 ## Credits
 
 * https://github.com/nashory/gans-awesome-applications
